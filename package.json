@@ -1,0 +1,6 @@
+{
+  "name": "q1-2027-forecast",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": { "@vercel/functions": "^2.0.0" }
+}
